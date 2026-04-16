@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookstore Sales & Seasonal Demand Analysis</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 { margin: 0; font-size: 2.5em; }
+        header p { margin: 10px 0 0; font-size: 1.2em; opacity: 0.8; }
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: auto;
+            border-bottom: 1px solid #eee;
+        }
+        .card-content {
+            padding: 20px;
+        }
+        .card-content h3 {
+            margin: 0 0 10px;
+            color: #2c3e50;
+        }
+        .card-content p {
+            margin: 0;
+            color: #666;
+            font-size: 0.95em;
+            line-height: 1.5;
+        }
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Bookstore Sales & Seasonal Demand Analysis</h1>
+    <p>Data-Driven Insights for Retail Optimization</p>
+</header>
+
+<div class="container">
+    <div class="grid">
+
+        <div class="card">
+            <img src="sales_trend.png" alt="Sales Trend">
+            <div class="card-content">
+                <h3>Sales Trend</h3>
+                <p>Overall weekly sales trend from 2010 to 2012, showing periodic spikes during holiday seasons.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <img src="seasonal_sales.png" alt="Seasonal Performance">
+            <div class="card-content">
+                <h3>Seasonal Performance</h3>
+                <p>Comparison of average weekly sales across the four seasons, highlighting Winter as the peak demand period.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <img src="branch_performance.png" alt="Branch Performance">
+            <div class="card-content">
+                <h3>Branch Performance</h3>
+                <p>Identification of the top 10 high-performing bookstore branches by total sales volume.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <img src="correlation_heatmap.png" alt="Economic Correlation">
+            <div class="card-content">
+                <h3>Economic Correlation</h3>
+                <p>Heatmap showing the relationship between sales and external factors like CPI, Unemployment, and Temperature.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <img src="holiday_vs_regular_sales.png" alt="Holiday Impact">
+            <div class="card-content">
+                <h3>Holiday Impact</h3>
+                <p>A boxplot visualization quantifying the 'Holiday Lift' in sales compared to regular weeks.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <img src="monthly_yearly_heatmap.png" alt="Monthly Heatmap">
+            <div class="card-content">
+                <h3>Monthly Heatmap</h3>
+                <p>A breakdown of average sales by month and year, confirming December as the consistent annual peak.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <img src="moving_averages.png" alt="Moving Averages">
+            <div class="card-content">
+                <h3>Moving Averages</h3>
+                <p>Smoothed sales data using 4-week and 12-week windows to identify broader market trends.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <img src="time_series_decomposition.png" alt="Time Series Decomposition">
+            <div class="card-content">
+                <h3>Time Series Decomposition</h3>
+                <p>Decomposing the data into Trend, Seasonality, and Residuals to understand underlying growth.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <img src="actual_vs_predicted.png" alt="Model Prediction">
+            <div class="card-content">
+                <h3>Model Prediction</h3>
+                <p>Comparison of actual sales vs. predicted values from the Random Forest model.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <img src="feature_importance.png" alt="Feature Importance">
+            <div class="card-content">
+                <h3>Feature Importance</h3>
+                <p>Analysis of which variables (e.g., Bookstore_ID, CPI, Month) most significantly influence sales.</p>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+<footer>
+    <p>Generated for Bookstore Sales Analysis Project &copy; 2026</p>
+</footer>
+
+</body>
+</html>
